@@ -1,0 +1,14 @@
+1. Fonctionnement de l'algorithme de Floyd-Warshall
+
+L'algorithme de Floyd-Warshall est un algorithme de programmation dynamique qui calcule les plus courts chemins entre toutes les paires de sommets d'un graphe orienté et valué.
+Le principe clé
+
+Il repose sur une idée simple : pour chaque paire de sommets (i,j), on vérifie s'il est plus court de passer directement de i à j ou de passer par un sommet intermédiaire k.
+Les étapes
+
+    Initialisation : On crée une matrice de distances L où L[i][j] est le poids de l'arc (i,j). Si aucun arc n'existe, la distance est +∞. La distance L[i][i] est fixée à 0. On crée aussi une matrice de prédécesseurs P pour reconstruire les chemins.
+
+    Itérations (la "Triple Boucle") : On fait varier k (le sommet intermédiaire) de 0 à n−1. Pour chaque k, on met à jour chaque cellule (i,j) de la matrice :
+    L[i][j]=min(L[i][j],L[i][k]+L[k][j])
+
+    Détection de circuit absorbant : Après l'exécution, si un élément sur la diagonale principale est négatif (L[i][i]<0), cela signifie qu'il existe un circuit de poids total négatif passant par i.
