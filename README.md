@@ -26,11 +26,12 @@ Traitement d’un graphe :
 (1) Dans un premier temps, l’utilisateur indique le graphe à analyser. Les graphes seront identifiés par des numéros.
 => Done 
 
-(2) Le graphe est ensuite chargé en mémoire à partir de sa description contenue dans un fichier
-au format « texte ». Voir annexe.
-(3) Le graphe « lu » est stocké dans des structures de données. A partir de ce stade, votre pro-
-gramme ne doit en aucun cas accéder une seconde fois au fichier : seule la représentation
-en mémoire est utilisée.
+(2) Le graphe est ensuite chargé en mémoire à partir de sa description contenue dans un fichier au format « texte ». Voir annexe.
+=> Done 
+
+(3) Le graphe « lu » est stocké dans des structures de données. A partir de ce stade, votre programme ne doit en aucun cas accéder une seconde fois au fichier : seule la représentation en mémoire est utilisée.
+=> Done
+
 (4) Le graphe est ensuite affiché à l’écran sous forme matricielle : une matrice de valeurs.
 Faites très attention à la lisibilité de cet affichage, notamment l’alignement des colonnes et
 l’identification des sommets (titres des lignes et colonnes).

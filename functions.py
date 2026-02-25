@@ -1,6 +1,6 @@
 import math
 
-def get_matrix_from_file(file_path):
+def get_graph_from_file(file_path):
     """
     Lit un graphe depuis un fichier .txt et retourne sa matrice d'adjacence.
     """
@@ -10,6 +10,9 @@ def get_matrix_from_file(file_path):
             
             # Ligne 1 : Nombre de sommets
             num_vertices = int(lines[0].strip())
+
+            # Ligne 2 : Nombre d'arcs
+            num_arcs = int(lines[1].strip())
             
             # Initialisation de la matrice avec l'infini et 0 sur la diagonale
             matrix = [[math.inf] * num_vertices for _ in range(num_vertices)]
@@ -25,7 +28,8 @@ def get_matrix_from_file(file_path):
                     # On place le poids dans la matrice
                     matrix[u][v] = weight
                     
-            return matrix
+            return num_vertices, num_arcs, matrix
+            # Question 2 & 3
         
     except FileNotFoundError:
         print(f"Error: The file {file_path} was not found.")
