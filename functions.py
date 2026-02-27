@@ -20,7 +20,6 @@ def get_graph_from_file(file_path):
                 matrix[i][i] = 0
             
             # Lecture des arcs à partir de la ligne 3
-            # On ignore la ligne 2 (nombre d'arcs) pour le remplissage
             for line in lines[2:]:
                 parts = line.split()
                 if len(parts) == 3:
@@ -39,8 +38,8 @@ def get_graph_from_file(file_path):
 
 
 def display_matrix(matrix):
-    """Affiche une matrice avec alignement (Exigence : [cite: 24])"""
-    header = "   ".join(f"{i:4}" for i in range(len(matrix)))
+    """Question 4 : Affichage de la matrice correspondant au graphe"""
+    header = "    ".join(f"{i:4}" for i in range(len(matrix)))
     print(header)
     print("    " + "-" * (len(header) - 4))
     for i in range(len(matrix)):

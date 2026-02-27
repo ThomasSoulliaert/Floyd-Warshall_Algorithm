@@ -23,7 +23,7 @@ def main():
             # Appel de ta fonction pour charger le graphe en mémoire [cite: 19, 21]
             # À partir de là, le programme n'accédera plus au fichier [cite: 22]           
             num_vertices, num_arcs, matrix = get_graph_from_file(filename)
-            
+
             display_matrix(matrix)
             if matrix is not None:
                 print(f"\n[SUCCÈS] Le graphe {choice} a été chargé en mémoire.")

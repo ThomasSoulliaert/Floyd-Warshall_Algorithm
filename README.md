@@ -32,9 +32,9 @@ Traitement d’un graphe :
 (3) Le graphe « lu » est stocké dans des structures de données. A partir de ce stade, votre programme ne doit en aucun cas accéder une seconde fois au fichier : seule la représentation en mémoire est utilisée.
 => Done
 
-(4) Le graphe est ensuite affiché à l’écran sous forme matricielle : une matrice de valeurs.
-Faites très attention à la lisibilité de cet affichage, notamment l’alignement des colonnes et
-l’identification des sommets (titres des lignes et colonnes).
+(4) Le graphe est ensuite affiché à l’écran sous forme matricielle : une matrice de valeurs. Faites très attention à la lisibilité de cet affichage, notamment l’alignement des colonnes et l’identification des sommets (titres des lignes et colonnes).
+=> Done
+
 (5) L’algorithme de Floyd-Warshall est exécuté. Les valeurs intermédiaires des données de
 l’algorithme (matrices habituellement nommées ‘L’ et ‘P’) sont affichées.
 1
